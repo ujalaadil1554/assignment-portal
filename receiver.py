@@ -84,4 +84,4 @@ def receive_report():
 if __name__ == "__main__":
     print("Report receiver running on http://localhost:5001/report")
     print("Reports will be saved to:", REPORT_FILE)
-    app.run(host="127.0.0.1", port=5001)
+    app.run(host="0.0.0.0", port=5001)
