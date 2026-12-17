@@ -12,7 +12,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-               sh 'echo "Using local project files"; ls -la'
+               checkout scm
             }
         }
 
